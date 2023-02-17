@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Link0Darck/Inari/main/Img/Inari-2.PNG)
